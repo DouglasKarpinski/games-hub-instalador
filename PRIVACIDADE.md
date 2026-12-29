@@ -1,15 +1,15 @@
-# Política de privacidade do Games Hub
+# Política de privacidade do Games Hub Brasil
 
-Última atualização: 28 de dezembro de 2026
+Última atualização: 29 de dezembro de 2026
 
-O Games Hub mostra jogos grátis de várias lojas e guarda a lista dos que você já resgatou. **O desenvolvedor não recebe nenhum dado seu.** O programa não tem anúncios, estatísticas de uso nem servidor próprio.
+O Games Hub Brasil mostra jogos grátis de várias lojas e guarda a lista dos que você já resgatou. **O desenvolvedor não recebe nenhum dado seu.** O programa não tem anúncios, estatísticas de uso nem servidor próprio.
 
 ## O que fica no seu computador
 - A lista de jogos, os sites que você adicionou e as suas preferências.
 - O nome de exibição da sua conta da Epic Games, quando você conecta, só para mostrar na tela qual conta está em uso.
 - Os dados de login das lojas que você abre dentro do programa, guardados como em um navegador.
 
-O Games Hub não lê nem guarda sua senha. Você a digita na página da própria loja.
+O Games Hub Brasil não lê nem guarda sua senha. Você a digita na página da própria loja.
 
 ## Com quem o programa se comunica
 - **Epic Games**, **LootScraper** e **GamerPower**: para buscar as listas públicas de jogos grátis.
