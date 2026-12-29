@@ -7,7 +7,7 @@ O Games Hub Brasil mostra jogos grátis de várias lojas e guarda a lista dos qu
 ## O que fica no seu computador
 - A lista de jogos, os sites que você adicionou e as suas preferências.
 - O nome de exibição da sua conta da Epic Games, quando você conecta, só para mostrar na tela qual conta está em uso.
-- Os dados de login das lojas que você abre dentro do programa, guardados como em um navegador.
+- Os dados de login das lojas que você abre dentro do programa, guardados como em um navegador. O programa só confere se existe um login ativo; não lê nem copia a senha.
 
 O Games Hub Brasil não lê nem guarda sua senha. Você a digita na página da própria loja.
 
